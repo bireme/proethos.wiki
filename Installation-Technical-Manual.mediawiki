@@ -114,7 +114,7 @@ All other fields refer to the connection with database, such as Database name, U
 It is possible to create the“_db/db_paho.php” file manually, scecially when not giving write permissions to the Apache user below htdocs. Therefore, the file must be created below "_db" subdirectory and named to "db_paho.php" as described below and customized for each server. 
 
 <pre> db.php
- <?php
+ <\?php
  /* Data Base - Config */
  
  $base='mysql';          /* or mysqlPDO */
@@ -126,14 +126,15 @@ It is possible to create the“_db/db_paho.php” file manually, scecially when 
  $ok = db_connect();
  ?>
 </pre>
+
 === Initializing the system ===
 
 At the first attempt to log in the system it is set by default to the values below:
 
-User
-Password
-Admin
-proethos
+ User
+ Password
+ Admin
+ proethos
 
 == CONFIGURING ==
 
