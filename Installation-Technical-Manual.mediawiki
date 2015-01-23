@@ -60,6 +60,7 @@ To install the system by using the GIT client, type in the Linux command line - 
 
 In order to download the last version of ProEthos system, please access the link https://github.com/bireme/proethos and click the icon “Download ZIP” on the right side of the page.
 
+
 Figure 1 - Download icon
 
 After clicking, GitHub makes available the last version to be saved on your computer.
@@ -113,8 +114,9 @@ All other fields refer to the connection with database, such as Database name, U
 
 It is possible to create the“_db/db_paho.php” file manually, scecially when not giving write permissions to the Apache user below htdocs. Therefore, the file must be created below "_db" subdirectory and named to "db_paho.php" as described below and customized for each server. 
 
-<pre> db.php
- <\?php
+``` db.php
+
+ <?php
  /* Data Base - Config */
  
  $base='mysql';          /* or mysqlPDO */
@@ -125,7 +127,7 @@ It is possible to create the“_db/db_paho.php” file manually, scecially when 
  
  $ok = db_connect();
  ?>
-</pre>
+```
 
 === Initializing the system ===
 
