@@ -138,7 +138,7 @@ proethos
 == CONFIGURING ==
 
 === Data configuration of the  Committee ===
-('''data being reviewed''')
+(''data being reviewed'')
 
 === Software update ===
 
