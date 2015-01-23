@@ -31,7 +31,7 @@ The system has many features, being the most relevant:
 * Minimun storage availability of 20 Gigabytes for file storage and system installation.
 * FTP backup recommended or automatic backup in case of a dedicated server.
 *  Broadbend internet connection, specially for system managers.
-• GIT client installed in case it is intended to install the system through the GitHub service.
+* GIT client installed in case it is intended to install the system through the GitHub service.
 
 ==== Pre-requirements ====
 
@@ -76,18 +76,18 @@ It is recommended to send the files via FTP or install the system directly on Li
 
 Create a database in the MySQL server named proethos - or the most suitable name to the server being installed or to the institution's security criteria. The following data are required for the connection:
 
-Requirement
-Value (Example)
-Server
-Localhost
-Database
-Proethos
-User
-sa_proethos
-Password
-**********
-DB Software
-MySQL
+ Requirement
+ Value (Example)
+ Server
+ Localhost
+ Database
+ Proethos
+ User
+ sa_proethos
+ Password
+ **********
+ DB Software
+ MySQL
 
 This file is created just once. In case any system parameter is changed, the configuration file must be removed from the system by the technical administrator via FTP.
 
@@ -113,7 +113,7 @@ All other fields refer to the connection with database, such as Database name, U
 
 It is possible to create the“_db/db_paho.php” file manually, scecially when not giving write permissions to the Apache user below htdocs. Therefore, the file must be created below "_db" subdirectory and named to "db_paho.php" as described below and customized for each server. 
 
- db.php
+<pre> db.php
  <?php
  /* Data Base - Config */
  
@@ -125,7 +125,7 @@ It is possible to create the“_db/db_paho.php” file manually, scecially when 
  
  $ok = db_connect();
  ?>
-
+</pre>
 === Initializing the system ===
 
 At the first attempt to log in the system it is set by default to the values below:
