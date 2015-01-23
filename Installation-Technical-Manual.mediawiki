@@ -135,8 +135,10 @@ Password
 Admin
 proethos
 
-=== Data configuration of the  Committee ===
+== CONFIGURING ==
 
+=== Data configuration of the  Committee ===
+('''data being reviewed''')
 
 === Software update ===
 
