@@ -98,16 +98,19 @@ In order to download the last version of ProEthos system, please access the link
 
 
 [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image007.png]]
+
 Figure 1 - Download icon
 
 After clicking, GitHub makes available the last version to be saved on your computer.
 
 [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image008.png]]
+
 Figure 2 - Download of ProEthos in ZIP format
 
 All the contents of the file must be unzipped - WinRar recommended - and then transferred to the web server that will host the system.
 
 [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image010.png]]
+
 Figure 3 - File structure
 
 It is recommended to send the files via FTP or install the system directly on Linux servers through GitHub client software.
@@ -116,18 +119,26 @@ It is recommended to send the files via FTP or install the system directly on Li
 
 Create a database in the MySQL server named proethos - or the most suitable name to the server being installed or to the institution's security criteria. The following data are required for the connection:
 
- Requirement
- Value (Example)
- Server
- Localhost
- Database
- Proethos
- User
- sa_proethos
- Password
- **********
- DB Software
- MySQL
+{|
+!align="left"|Requirement
+!align="left"|Value(example)
+|-
+|Server
+|Localhost
+|-
+|Database
+|Proethos
+|-
+|User
+|sa_proethos
+|-
+|Password
+|<pre>**********</pre>
+|-
+|DB Software
+|MySQL
+|}
+
 
 This file is created just once. In case any system parameter is changed, the configuration file must be removed from the system by the technical administrator via FTP.
 
@@ -140,6 +151,7 @@ The first access to the system requires the database connection file configurati
 If the “_db/db_paho.php” is not found, the system redirects to the system configuration screen, as displayed in the Figure 4.
 
 [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image012.png]]
+
 Figure 4 - DB file configuration screen
 
 In this screen it is supposed to display the database type (Base Type), having the following options:
@@ -174,10 +186,13 @@ It is possible to create the“_db/db_paho.php” file manually, scecially when 
 
 At the first attempt to log in the system it is set by default to the values below:
 
- User
- Password
- Admin
- proethos
+{|
+!align="left"|User
+!align="left"|Password
+|-
+|Admin
+|proethos
+|}
 
 == CONFIGURING ==
 
