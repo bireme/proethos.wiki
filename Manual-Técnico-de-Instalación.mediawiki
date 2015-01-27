@@ -37,3 +37,65 @@
 |BIREME/MTI/RST/acs
 |Revisión del Documento
 |}
+
+
+== LICENCIA DEL SISTEMA  ==
+
+ProEthos es una colaboración entre la Organización Panamericana de la Salud y la Pontifícia Universidade Católica do Paraná. Todos los derechos son reservados a la Organizacion Panamericana de la Salud.
+
+== INTRODUCIÓN AL SISTEMA ==
+
+El ProEthos es un sistema de gestión de evaluación de las comisiones de ética en investigación, proponiendo una metodología de sometimiento, evaluación y manejo de los protocolos sometidos para apreciación de las comisiones de ética.
+
+=== Características y funcionalidades principales ===
+
+El código fuente se encuentra disponible para bajar desde el protal del GitHub a través de la dirección https://github.com/bireme/proethos. Su implementación fue realizada en ApacheTM y PHP4 o superior y el sistema de manejo de bases de datos en MySQLTM.
+
+El sistema tiene varias funcionalidades y entre ellas se destacan:
+* Sometimiento de protocolos de investigación para evaluación ética;
+* Almacenamiento de documentos;
+* Sometimiento de correciones, informes de eventos adversos y notificaciones después de su aprobación;
+* Suporte a múltiples idiomas, sendo nativos el Portugués de Brasil, Español, Inglés y Francés;
+* Evaluación por un o múltiples relatores;
+* Acceso a los protocolos por todos los miembros de la comisión;
+* Interoperabilidad de datos con los 20 campos de la OMS para ensayos clínicos (habilitación opcional);
+* Comunicación con investigadores a través de correo electrónico y  registro de las comunicaciones.
+
+=== Arquitectura ===
+
+==== Requisitos generales para la instalación ====
+
+* Un servidor con el sistema operativo GNU/Linux preferido o servicio de hosting de sitio Linux con suporte a PHPTM y base de datos MySQLTM.
+* Disponibilidad de almacenamiento mínimo de 20 Gigabytes para guarda de archivos e instalación del sistema.
+* Se recomienda un sistema de respaldo (backup) por FTP o backup automático en el caso de servidor dedicado.
+* Conexión con la Internet en banda ancha, especialmente para los gestores del sistema.
+* Tener instalado el cliente GIT el caso que se optó por instalar el sistema a través del servicio GitHub.
+
+==== Requisitos previos ====
+
+Acerca de servicios y autorizaciones necesarias al sistema se destacan:
+* Servicio de correo habilitado en el servidor, permitindo el envio de correo electrónico a través de una dirección de correo autenticada.
+* Tener el directorio “repositorio” con permisos de escritura y lectura para transferir y almacenar archivos.
+* Se recomenda habilitar el CURL para acceso de actualizaciones del sistema (opcional)
+
+
+== INSTALACIÓN ==
+
+=== Download del sistema ===
+
+Hay dos modos para se instalar el sistema:
+* con versionamiento (git);
+* sin versionamento (zip).
+
+==== Instalación a través de cliente GIT (versionamiento) ====
+
+Ese es el modo preferible para se instalar el sistema, porque se permite actualizar el aplicativo en modo simple y seguro, y también manteniendo las personalizaciones privadas, configuraciones generales del sistema etc.
+
+Para instalar el sistema por el cliente del GIT, escriba en la linea de comandos de Linux - bajo el directorio donde se desea instalar el paquete - el comando abajo:
+
+ git clone git://github.com/bireme/proethos.git proethos
+
+==== Instalación por paquete zip ====
+
+Para descargar la última versión del sistema ProEthos acceda el enlace https://github.com/bireme/proethos y haga un clic en el icono “Download ZIP” que se encuentra al lado derecho de la página.
+
