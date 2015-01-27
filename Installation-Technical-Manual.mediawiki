@@ -1,6 +1,6 @@
 [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image002.jpg]]
 
-= Installation Technical Manual =
+= Technical Installation Manual =
 * Project: Proethos
 * Version 0.14.34
 
