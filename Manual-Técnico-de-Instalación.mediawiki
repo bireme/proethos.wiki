@@ -199,8 +199,7 @@ En el primer login el sistema se encuentra configurado préviamente con el usuar
 
 == Configurando ==
 
-=== 
-Configuración de los datos de la Comisión ===
+=== Configuración de los datos de la Comisión ===
 
 (''Texto en producción'')
 
