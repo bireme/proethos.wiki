@@ -1,6 +1,26 @@
+[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image002.jpg]]
+
 = Installation Technical Manual =
 * Project: Proethos
 * Version 0.14.34
+
+[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image006.png]] [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image003.png]]
+
+{| class="wikitable"
+!colspan="4" align="left"|DESCRIPTION
+|-
+|colspan="4" align="left"|PROETHOS SETUP AND CONFIGURATION MANUAL
+|-
+!align="left"|UPDATING
+!
+!align="left"|LANGUAGE
+!align="left"|REVISION
+|-
+|23/jan./2014
+| 
+|ENGLISH
+|0.14.34
+|}
 
 == SYSTEM LICENSE ==
 
