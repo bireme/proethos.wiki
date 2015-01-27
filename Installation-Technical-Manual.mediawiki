@@ -22,6 +22,22 @@
 |0.14.34
 |}
 
+{| class="wikitable" align="left"
+!colspan="3" align="left"|REVISION CONTROL
+|-
+!align="left"|DATE
+!align="left"|RESPONSIBLE
+!align="left"|ACTION
+|-
+|05/nov./2014
+|Rene Faustino Gabriel Junior
+|Document Creation
+|-
+|19/jan./2014
+|BIREME/MTI/RST/acs
+|Document revision
+|}
+
 == SYSTEM LICENSE ==
 
 ProEthos system is a partnership between Pan American Health Organization and the Pontifícia Universidade Católica do Paraná. All rights reserved to the Pan American Health Organization.
