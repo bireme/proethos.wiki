@@ -97,14 +97,17 @@ To install the system by using the GIT client, type in the Linux command line - 
 In order to download the last version of ProEthos system, please access the link https://github.com/bireme/proethos and click the icon “Download ZIP” on the right side of the page.
 
 
+[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image007.png]]
 Figure 1 - Download icon
 
 After clicking, GitHub makes available the last version to be saved on your computer.
 
+[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image008.png]]
 Figure 2 - Download of ProEthos in ZIP format
 
 All the contents of the file must be unzipped - WinRar recommended - and then transferred to the web server that will host the system.
 
+[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image010.png]]
 Figure 3 - File structure
 
 It is recommended to send the files via FTP or install the system directly on Linux servers through GitHub client software.
@@ -136,6 +139,7 @@ The first access to the system requires the database connection file configurati
 
 If the “_db/db_paho.php” is not found, the system redirects to the system configuration screen, as displayed in the Figure 4.
 
+[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image012.png]]
 Figure 4 - DB file configuration screen
 
 In this screen it is supposed to display the database type (Base Type), having the following options:
