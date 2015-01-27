@@ -16,7 +16,7 @@
 !align="left"|LANGUAGE
 !align="left"|REVISION
 |-
-|23/jan./2014
+|jan./23/2015
 | 
 |ENGLISH
 |0.14.34
@@ -29,11 +29,11 @@
 !align="left"|RESPONSIBLE
 !align="left"|ACTION
 |-
-|05/nov./2014
+|nov./05/2014
 |Rene Faustino Gabriel Junior
 |Document Creation
 |-
-|19/jan./2014
+|jan./19/2015
 |BIREME/MTI/RST/acs
 |Document revision
 |}
