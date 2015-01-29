@@ -1,10 +1,10 @@
-[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image002.jpg]]
+[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/es/image002.jpg]]
 
 = MANUAL TÉCNICO DE INSTALACIÓN =
 * Proyecto: Proethos
 * Versión 0.14.34
 
-[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image006.png]] [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image003.png]]
+[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/es/image006.png]] [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/es/image003.png]]
 
 {| class="wikitable"
 !colspan="4" align="left"|DESCRIPCIÓN
@@ -105,13 +105,13 @@ Figura 1 - Icone para Download
 
 Después del clic el sitio de GitHub proporcionará el paquete de la última versión para ser guardado en su computadora.
 
-[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image008.png]]
+[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/es/image008.png]]
 
 Figura 2 - Download del ProEthos en formato ZIP
 
 Todo el contenido del archivo deberá ser despaquetado - se recomienda utilizar el aplicativo WinRar - y después transportar al servidor web que alojará el sistema.
 
-[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image010.png]]
+[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/es/image010.png]]
 
 Figura 3 - Estructura de archivos
 
@@ -151,7 +151,7 @@ En el primero acceso del sistema es necesario tener las configuraciones del arch
 
 Si el archivo “_db/db_paho.php” no es localizado, el sistema redirecciona para el area de configuración, presentando la pantalla de la figura 4.
 
-[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/en/image012.png]]
+[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/es/image012.png]]
 
 Figura 4 - Pantalla de configuración do archivo DB
 
@@ -164,7 +164,6 @@ En el campo Database host se debe informar el IP o el nombre del servidor de la 
 Los otros campos se refieren a la conexión con la base de datos, como el nombre de la base (Database name), usuario de conexión (User name) y la contraseña (Password). En caso de error, el sistema informa en una caja de texto abajo los problema encuentrados. Si todo estuvier configurado correctamente, el archivo db_paho.php es creado automáticamente, informando el mensaje de éxito.
 
 === Creación manual del archivo de acceso a la base de datos ===
-
 
 Se puede optar por crear el archivo “_db/db_paho.php” manualmente, el caso que no se desea habilitar permisos de escritura para el usuario del Apache en esta carpeta. Si es así, se debe crear el archivo con el contenido abajo, personalizado para cada servidor. Se debe guardar ese archivo en el subdirectorio “_db” con el nombre “db_paho.php”.
 
@@ -183,7 +182,6 @@ Se puede optar por crear el archivo “_db/db_paho.php” manualmente, el caso q
  $ok = db_connect();
  ?>
 ```
-
 
 === Inicializar el sistema ===
 
