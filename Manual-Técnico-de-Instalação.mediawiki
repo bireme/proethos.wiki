@@ -201,8 +201,7 @@ No primeiro login o sistema vem pré configurado para o usuário e senha abaixo:
 
 == Configurações ==
 
-=== 
-Configuração dos dados do Comitê ===
+=== Configuração dos dados do Comitê ===
 
 (''Texto em produção'')
 
