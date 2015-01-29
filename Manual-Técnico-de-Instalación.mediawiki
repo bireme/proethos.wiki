@@ -49,7 +49,7 @@ El ProEthos es un sistema de gestión de evaluación de las comisiones de ética
 
 === Características y funcionalidades principales ===
 
-El código fuente se encuentra disponible para bajar desde el protal del GitHub a través de la dirección https://github.com/bireme/proethos. Su implementación fue realizada en ApacheTM y PHP4 o superior y el sistema de manejo de bases de datos en MySQLTM.
+El código fuente se encuentra disponible para bajar desde el protal del GitHub a través de la dirección https://github.com/bireme/proethos. Su implementación fue realizada en Apache&trade; y PHP4 o superior y el sistema de manejo de bases de datos en MySQL&trade;.
 
 El sistema tiene varias funcionalidades y entre ellas se destacan:
 * Sometimiento de protocolos de investigación para evaluación ética;
@@ -65,7 +65,7 @@ El sistema tiene varias funcionalidades y entre ellas se destacan:
 
 ==== Requisitos generales para la instalación ====
 
-* Un servidor con el sistema operativo GNU/Linux preferido o servicio de hosting de sitio Linux con suporte a PHPTM y base de datos MySQLTM.
+* Un servidor con el sistema operativo GNU/Linux preferido o servicio de hosting de sitio Linux con suporte a PHP&trade; y base de datos MySQL&trade;.
 * Disponibilidad de almacenamiento mínimo de 20 Gigabytes para guarda de archivos e instalación del sistema.
 * Se recomienda un sistema de respaldo (backup) por FTP o backup automático en el caso de servidor dedicado.
 * Conexión con la Internet en banda ancha, especialmente para los gestores del sistema.
@@ -210,4 +210,3 @@ Para realizar la actualización, accede en la linea de comandos el directorio de
  git pull
 
 NOTA: El caso que hubo personalización en alguna parte del código del aplicativo, el GIT informará que hay una inconsistencia para ejecutar la actualización. En ese caso, consulte la documentación de GitHub para restablecer los archivos que no se deben incluir en la actualización.
-
