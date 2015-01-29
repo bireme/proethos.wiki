@@ -48,7 +48,7 @@ ProEthos is a management system for the assessment of Ethics Research Committees
 
 === Characteristics and main features ===
 
-The source code is available for download from GitHub portal throught the address https://github.com/bireme/proethos. It has been implemented in ApacheTM and PHP4 or higher, having a layer for storage in MySQLTM database management.
+The source code is available for download from GitHub portal throught the address https://github.com/bireme/proethos. It has been implemented in Apache&trade; and PHP4 or higher, having a layer for storage in MySQL&trade; database management.
 
 The system has many features, being the most relevant:
 * Submission of research protocols for ethics assessment;
@@ -63,7 +63,7 @@ The system has many features, being the most relevant:
 
 ==== General requirements for installation ====
 
-* A server with GNU/Linux preferred distro or hosting service of a Linux site with support to PHPTM and MySQLTM database.
+* A server with GNU/Linux preferred ''distro'' or hosting service of a Linux site with support to PHP&trade; and MySQL&trade; database.
 * Minimun storage availability of 20 Gigabytes for file storage and system installation.
 * FTP backup recommended or automatic backup in case of a dedicated server.
 *  Broadbend internet connection, specially for system managers.
@@ -117,7 +117,7 @@ It is recommended to send the files via FTP or install the system directly on Li
 
 === Create a database in the MySQL server ===
 
-Create a database in the MySQL server named proethos - or the most suitable name to the server being installed or to the institution's security criteria. The following data are required for the connection:
+Create a database in the MySQL server named ''proethos'' - or the most suitable name to the server being installed or to the institution's security criteria. The following data are required for the connection:
 
 {|
 !align="left"|Requirement
