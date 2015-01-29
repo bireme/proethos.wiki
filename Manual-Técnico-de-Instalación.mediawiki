@@ -4,7 +4,7 @@
 * Proyecto: Proethos
 * Versión 0.14.34
 
-[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/es/image006.png]] [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/es/image003.png]]
+[[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/es/ops-oms.jpg]] [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/es/image003.png]]
 
 {| class="wikitable"
 !colspan="4" align="left"|DESCRIPCIÓN
