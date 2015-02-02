@@ -98,29 +98,29 @@ Para instalar o sistema pelo cliente do GIT, digite na linha de comando do Linux
 
 ==== Instalação por pacote compactado ====
 
-Para baixar a última versão do sistema ''ProEthos'' acesse o link <pre>https://github.com/bireme/proethos</pre> e clique no icone “Download ZIP” que se encontra no lado direito da página.
+Para baixar a última versão do sistema ''ProEthos'' acesse o link <pre>https://github.com/bireme/proethos</pre> e clique no icone ''Download ZIP'' que se encontra no lado direito da página.
 
 [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/pt/image007.png]]
 
-Figura 1 - Icone para Download
+Figura 1 - Icone para ''Download''
 
-Ao clicar o GitHub irá disponibilizar a última versão a qual deve ser salva em seu computador.
+Ao clicar o ''GitHub'' irá disponibilizar a última versão a qual deve ser salva em seu computador.
 
 [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/pt/image008.png]]
 
-Figura 2 - Download do ProEthos em ZIP
+Figura 2 - Download do ''ProEthos'' em ''ZIP''
 
-Todo o conteúdo do arquivo deverá ser descompactado - recomenda-se o WinRar - e transferido para o servidor Web que hospedará o sistema.
+Todo o conteúdo do arquivo deverá ser descompactado - recomenda-se o ''WinRar'' - e transferido para o servidor Web que hospedará o sistema.
 
 [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/pt/image010.png]]
 
 Figura 3 - Estrutura dos arquivos
 
-Recomenda-se o envio dos arquivos por FTP, ou instalação do sistema diretamente através do software cliente do GitHub em servidores Linux.
+Recomenda-se o envio dos arquivos por ''FTP'', ou instalação do sistema diretamente através do ''software'' cliente do ''GitHub'' em servidores ''Linux''.
 
-=== Criar um banco de dados no servidor MySQL ===
+=== Criar um banco de dados no servidor ''MySQL'' ===
 
-Crie uma base de dados no servidor MySQL com o nome de proethos - ou o nome que melhor se adaptar ao servidor instalado s ou aos critérios de segurança da instituição. Os dados baixo serão necessários para conexão:
+Crie uma base de dados no servidor ''MySQL'' com o nome de '''proethos''' - ou o nome que melhor se adaptar ao servidor instalado s ou aos critérios de segurança da instituição. Os dados no exemplo abaixo serão necessários para conexão:
 
 {|
 !align="left"|Requisito
@@ -128,10 +128,10 @@ Crie uma base de dados no servidor MySQL com o nome de proethos - ou o nome que 
 Valor (Exemplo)
 |-
 |Servidor
-|Localhost
+|localhost
 |-
 |Base de dados
-|Proethos
+|proethos
 |-
 |Usuário
 |sa_proethos
@@ -143,31 +143,31 @@ Valor (Exemplo)
 |MySQL
 |}
 
-Este arquivo só será criado uma única vez. Se houver qualquer alteração nos parâmetros do sistema, o arquivo de configuração deverá ser removido do sistema pelo administrador técnico do sistema por meio de FTP.
+Este arquivo só será criado uma única vez. Se houver qualquer alteração nos parâmetros do sistema, o arquivo de configuração deverá ser removido do sistema pelo administrador técnico do sistema por meio de ''FTP''.
 
-O arquivo de configuração é salvo dentro do subdiretório “_db”, localizado no diretório principal do sistema.
+O arquivo de configuração é salvo dentro do subdiretório ''_db'', localizado no diretório principal do sistema.
 
 === Ativação da conexão com o banco de dados ===
 
-No primeiro acesso ao sistema são necessárias as configurações do arquivo de conexão com o banco de dados. Para isso ocorrer basta acessar o sistema em sua página de instalação em qualquer browser, ex: htttp://www.proethos.paho.org/ .
+No primeiro acesso ao sistema são necessárias as configurações do arquivo de conexão com o banco de dados. Para isso ocorrer basta acessar o sistema em sua página de instalação em qualquer browser, ex: <pre>htttp://www.proethos.paho.org/</pre>
 
-Se não for localizado o arquivo “_db/db_paho.php” o sistema redireciona para a área de configuração do sistema, apresentando a tela da figura 4.
+Se não for localizado o arquivo ''_db/db_paho.php'' o sistema redireciona para a área de configuração do sistema, apresentando a tela da figura 4.
 
 [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/pt/image012.png]]
 
-Figura 4 - Tela de configuração do arquivo DB
+Figura 4 - Tela de configuração do arquivo ''DB''
 
-Nessa tela deve-se informar o tipo de banco de dados (Base Type), tendo como opções:
-* MySQL para conectar ao banco de dados MySQL com o método mysql_connect(), comum na maioria dos servidores.
-* MySQL(PDO) para acessar o banco de dados MySQL utilizando um driver com interface pelo PHP Data Objects (PDO). Esta função é utilizada quando o servidor informar que o método mysql_connect() está obsoleto.
+Nessa tela deve-se informar o tipo de banco de dados (''Base Type''), tendo como opções:
+* ''MySQL'' para conectar ao banco de dados ''MySQL'' com o método mysql_connect(), comum na maioria dos servidores.
+* ''MySQL(PDO)'' para acessar o banco de dados ''MySQL'' utilizando um driver com interface pelo ''PHP Data Objects (PDO)''. Esta função é utilizada quando o servidor informar que o método mysql_connect() está obsoleto.
 
-No campo Database host deve-se informar o IP ou nome do servidor do banco de dados, podendo ser utilizado “localhost” quando o banco de localiza do próprio servidor.
+No campo ''Database host'' deve-se informar o IP ou nome do servidor do banco de dados, podendo ser utilizado “localhost” quando o banco de localiza do próprio servidor.
 
-Os outros campos são referentes a conexão com o banco de dados, como o nome da base (Database name), usuário de conexão (User name) e a senha (Password). Em caso de erro, o sistema informa em uma caixa de texto abaixo as falhas. Se tudo estiver configurado corretamente, o arquivo db_paho.php é criado automaticamente, informando a mensagem de sucesso.
+Os outros campos são referentes a conexão com o banco de dados, como o nome da base (''Database name''), usuário de conexão (''User name'') e a senha (''Password''). Em caso de erro, o sistema informa em uma caixa de texto abaixo as falhas. Se tudo estiver configurado corretamente, o arquivo ''db_paho.php'' é criado automaticamente, informando a mensagem de sucesso.
 
 === Criação manual do arquivo de acesso ao banco de dados ===
 
-Pode-se optar em criar o arquivo “_db/db_paho.php” manualmente, caso não se queira habilitar o diretório com privilégios de escrita para o usuário do Apache, desta forma deve-se criar o arquivo com o conteúdo abaixo, personalizado para cada servidor. Deve-se salvar este arquivo no subdiretório “_db” com o nome “db_paho.php”.
+Pode-se optar em criar o arquivo ''_db/db_paho.php'' manualmente, caso não se queira habilitar o diretório com privilégios de escrita para o usuário do ''Apache'', desta forma deve-se criar o arquivo com o conteúdo abaixo, personalizado para cada servidor. Deve-se salvar este arquivo no subdiretório ''_db'' com o nome ''db_paho.php''.
 
 ```
  db.php
@@ -204,12 +204,12 @@ No primeiro login o sistema vem pré configurado para o usuário e senha abaixo:
 
 (''Texto em produção'')
 
-=== Atualização do software ===
+=== Atualização do ''software'' ===
 
-Caso o sistema tenha sido instalado utilizando o cliente GIT, será possível atualizar o software sempre que o repositório da aplicação for modificado.
+Caso o sistema tenha sido instalado utilizando o cliente ''GIT'', será possível atualizar o software sempre que o repositório da aplicação for modificado.
 
-Para realizar a atualização, acesse na linha de comando o diretório da aplicação (ex.: proethos) e digite:
+Para realizar a atualização, acesse na linha de comando o diretório da aplicação (ex.: ''proethos'') e digite:
 
  git pull
 
-NOTA: Caso tenha sido customizada alguma parte do código da aplicação, o GIT informará que existe uma inconsistência para executar a atualização. Neste caso, consulte a documentação do GitHub para redefinir que arquivos devem ser excluídos da atualização.
+NOTA: Caso tenha sido customizada alguma parte do código da aplicação, o ''GIT'' informará que existe uma inconsistência para executar a atualização. Neste caso, consulte a documentação do ''GitHub'' para redefinir que arquivos devem ser excluídos da atualização.
