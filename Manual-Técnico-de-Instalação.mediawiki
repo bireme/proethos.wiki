@@ -39,21 +39,20 @@
 |-
 |19/jan./2015
 |BIREME/MTI/RST/acs
-|
-Revisão do Documento
+|Revisão do Documento
 |}
 
 == LICENÇA DO SISTEMA ==
 
-O Sistema ProEthos é uma parceria entre a Organização Pan Americana da Saúde e a Pontifícia Universidade Católica do Paraná. Todos os direitos reservados à Organização Pan Americana da Saúde.
+O '''Sistema ProEthos''' é uma parceria entre a ''Organização Pan Americana da Saúde'' e a ''Pontifícia Universidade Católica do Paraná''. Todos os direitos reservados à ''Organização Pan Americana da Saúde''.
 
 == INTRODUÇÃO AO SISTEMA ==
 
-O ProEthos é um sistema de gestão de avaliação dos Comitês de ética em pesquisa, propondo uma metodologia de submissão, avaliação e gerenciamento dos protocolos submetidos para apreciação dos Comitês de ética.
+O ''ProEthos'' é um sistema de gestão de avaliação dos Comitês de ética em pesquisa, propondo uma metodologia de submissão, avaliação e gerenciamento dos protocolos submetidos para apreciação dos Comitês de ética.
 
 === Características e principais funcionalidades ===
 
-O código-fonte está disponível para ser baixado do Portal do GitHub no endereço https://github.com/bireme/proethos. Foi implementado em Apache&trade; e PHP4 ou superior tendo como camada de armazenamento o sistema gerenciador de banco de dados MySQL&trade;.
+O código-fonte está disponível para ser baixado do Portal do ''GitHub'' no endereço https://github.com/bireme/proethos. Foi implementado em ''Apache''&trade; e ''PHP4'' ou superior tendo como camada de armazenamento o sistema gerenciador de banco de dados ''MySQL''&trade;.
 
 O sistema possui variadas funcionalidades entre as quais destacam-se:
 * Submissão de protocolos de pesquisa para avaliação ética;
@@ -62,24 +61,24 @@ O sistema possui variadas funcionalidades entre as quais destacam-se:
 * Suporte a múltiplos idiomas, sendo já existentes o português do Brasil, espanhol, inglês e francês;
 * Avaliação por um ou múltiplos relatores;
 * Acesso aos protocolos por todos os membros do comitê;
-* Interoperabilidade de dados com os 20 campos da OMS para ensaios clínicos (habilitação opcional);
+* Interoperabilidade de dados com os 20 campos da ''OMS'' para ensaios clínicos (habilitação opcional);
 * Comunicação com investigadores por e-mail e registro das comunicações.
 
 === Arquitetura ===
 
 ==== Requisitos gerais para instalação ====
-* Um servidor com a sua distribuição GNU/Linux preferida ou serviço de hospedagem de site Linux com suporte a PHP&trade; e banco de dados MySQL&trade;.
-* Disponibilidade de armazenamento mínimo de 20 Gigabytes para armazenamento de arquivos e instalação do sistema.
-* Recomendado sistema de backup por FTP ou backup automático em caso de servidor dedicado.
+* Um servidor com a sua distribuição ''GNU/Linux'' preferida ou serviço de hospedagem de site ''Linux'' com suporte a ''PHP''&trade; e banco de dados ''MySQL''&trade;.
+* Disponibilidade de armazenamento mínimo de 20 ''Gigabytes'' para armazenamento de arquivos e instalação do sistema.
+* Recomendado sistema de backup por ''FTP'' ou ''backup'' automático em caso de servidor dedicado.
 * Conexão com a Internet em banda larga, principalmente para os gestores do sistema.
-* Ter instalado o cliente GIT caso seja optado por instalar o sistema por serviço GitHub.
+* Ter instalado o cliente GIT caso seja optado por instalar o sistema por serviço ''GitHub''.
 
 ==== Pré-requisitos ====
 
 Dos serviços e autorizações necessários ao sistema destacam-se:
 * Serviço de e-mail habilitado no servidor, podendo ser habilitado o envio de mensagens por um e-mail autenticado.
 * Habilitação do diretório “repositório” com privilégios de escrita e leitura para transferência e armazenamento de arquivos.
-* Recomenda-se a habilitação do CURL&trade; para acesso a atualizações do sistema (opcional)
+* Recomenda-se a habilitação do ''CURL''&trade; para acesso a atualizações do sistema (opcional)
 
 == INSTALAÇÃO ==
 
@@ -89,7 +88,7 @@ Há duas maneiras de se instalar o sistema:
 * com versionamento (git);
 * sem versionamento (zipado).
 
-==== Instalação por cliente GIT (versionamento) ====
+==== Instalação por cliente ''GIT'' (versionamento) ====
 
 Este é o modo preferível de instalar o sistema, uma vez que permite uma atualização da aplicação de forma simples e segura, podendo inclusive manter customizações particulares, configurações gerais do sistema etc.
 
@@ -99,7 +98,7 @@ Para instalar o sistema pelo cliente do GIT, digite na linha de comando do Linux
 
 ==== Instalação por pacote compactado ====
 
-Para baixar a última versão do sistema ProEthos acesse o link https://github.com/bireme/proethos e clique no icone “Download ZIP” que se encontra no lado direito da página.
+Para baixar a última versão do sistema ''ProEthos'' acesse o link <pre>https://github.com/bireme/proethos</pre> e clique no icone “Download ZIP” que se encontra no lado direito da página.
 
 [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/pt/image007.png]]
 
