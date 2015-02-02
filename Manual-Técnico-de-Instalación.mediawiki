@@ -191,7 +191,7 @@ En el primer login el sistema se encuentra configurado préviamente con el usuar
 !align="left"|Usuario
 !align="left"|Contraseña
 |-
-|Admin
+|admin
 |proethos
 |}
 
