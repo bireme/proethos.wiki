@@ -195,7 +195,7 @@ No primeiro login o sistema vem pré configurado para o usuário e senha abaixo:
 !align="left"|Usuario
 !align="left"|Senha
 |-
-|Admin
+|admin
 |proethos
 |}
 
