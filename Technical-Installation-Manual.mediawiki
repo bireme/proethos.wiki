@@ -190,7 +190,7 @@ At the first attempt to log in the system it is set by default to the values bel
 !align="left"|User
 !align="left"|Password
 |-
-|Admin
+|admin
 |proethos
 |}
 
