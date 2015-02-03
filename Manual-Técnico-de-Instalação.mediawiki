@@ -46,7 +46,7 @@
 
 O '''Sistema ProEthos''' é uma parceria entre a ''Organização Pan Americana da Saúde'' e a ''Pontifícia Universidade Católica do Paraná''. Todos os direitos reservados à ''Organização Pan Americana da Saúde''.
 
-== INTRODUÇÃO AO SISTEMA ==
+== Introdução ao sistema ==
 
 O ''ProEthos'' é um sistema de gestão de avaliação dos Comitês de ética em pesquisa, propondo uma metodologia de submissão, avaliação e gerenciamento dos protocolos submetidos para apreciação dos Comitês de ética.
 
