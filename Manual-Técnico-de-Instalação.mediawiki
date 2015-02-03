@@ -42,7 +42,7 @@
 |Revisão do Documento
 |}
 
-== LICENÇA DO SISTEMA ==
+== Licença do sistema ==
 
 O '''Sistema ProEthos''' é uma parceria entre a ''Organização Pan Americana da Saúde'' e a ''Pontifícia Universidade Católica do Paraná''. Todos os direitos reservados à ''Organização Pan Americana da Saúde''.
 
@@ -80,7 +80,7 @@ Dos serviços e autorizações necessários ao sistema destacam-se:
 * Habilitação do diretório “repositório” com privilégios de escrita e leitura para transferência e armazenamento de arquivos.
 * Recomenda-se a habilitação do ''CURL''&trade; para acesso a atualizações do sistema (opcional)
 
-== INSTALAÇÃO ==
+== Instalação ==
 
 === Download do sistema ===
 
