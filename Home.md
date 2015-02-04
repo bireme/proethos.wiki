@@ -8,6 +8,7 @@
 
 ## Troubleshooting
 
+* En [Español](/bireme/proethos/wiki/Resoluci%C3%B3n de Problemas)
 * Em [Português](/bireme/proethos/wiki/Resolu%C3%A7%C3%A3o-de-Problemas)
 
 
