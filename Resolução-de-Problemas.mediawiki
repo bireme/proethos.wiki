@@ -6,10 +6,10 @@
 #* Verifique a configuração de Virtual Host da instância.
 # Not Found - The requested URL /proethos/ was not found on this server.
 #* Verifique a estrutura de diretórios indicada em ''DocumentRoot'' no Virtual Host da instância.
-# ''http://<domain-name>/proethos/_install/''
+# ''http://&lt;domain-name&gt;/proethos/_install/''
 #* [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/pt/erro-setup1.jpg]]
 #* Usuário ''sa_proethos'' inexistente no ''MySQL'' e/ou senha incorreta. Pode também ter sido criado o usuário mas este não foi associado à base de dados ''proethos''.
-# ''http://<domain-name>/proethos/_install/''
+# ''http://&lt;domain-name&gt;/proethos/_install/''
 #* [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/pt/erro-setup2.jpg]]
 #* Altere a variável ''short_open_tag'' para 'On' no arquivo php.ini.
 #** short_open_tag = On
