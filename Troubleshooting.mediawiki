@@ -1,0 +1,24 @@
+= Troubleshooting =
+
+== Error messages and/or problems related to the system's installation ==
+
+# Forbidden / You don't have permission to access /proethos on this server.
+#* Check the site's Virtual Host configuration.
+# Not Found - The requested URL /proethos/ was not found on this server.
+#* Check the directory structure indicated by ''DocumentRoot'' in the site's Virtual Host.
+# ''http://&lt;domain-name&gt;/proethos/_install/''
+#* [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/pt/erro-setup1.jpg]]
+#* User ''sa_proethos'' does not exist in ''MySQL'' and/or incorrect password. User may have been created without associating with the ''proethos'' database.
+# ''http://&lt;domain-name&gt;/proethos/_install/''
+#* [[https://raw.githubusercontent.com/bireme/proethos/master/_documents/images/pt/erro-setup2.jpg]]
+#* Change the ''short_open_tag'' variable to 'On' in the php.ini file.
+#** short_open_tag = On
+
+== Error messages and/or problems accesing the system ==
+
+# This page is unavailable / This page cannot be displayed
+#* Check if:
+#** web server is online and web service has started properly;
+#** site's domain is registered in a DNS server;
+#** using ping and traceroute tools, there are possible communication problems between your computer and the web.
+
