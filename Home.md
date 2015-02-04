@@ -6,6 +6,8 @@
 * En [Español](/bireme/proethos/wiki/Manual-T%C3%A9cnico-de-Instalaci%C3%B3n)
 * Em [Português](/bireme/proethos/wiki/Manual-T%C3%A9cnico-de-Instala%C3%A7%C3%A3o)
 
+## Troubleshooting
 
+* Em [Português](/bireme/proethos/wiki/Resolu%C3%A7%C3%A3o-de-Problemas)
 
 
