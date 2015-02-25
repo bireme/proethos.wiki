@@ -77,6 +77,8 @@ Main services and authorizations required by the system:
 * “Repository” directory enabled with read/write permissions for file transfer and storage.
 * ''CURL''&trade; enabled for access to system updates is recommended (optional)
 
+NOTE: Make sure that ''short_open_tag'' is set to ''On'' in php.ini file. Otherwise, logon process will fail.
+
 == INSTALLING ==
 
 === System download ===
