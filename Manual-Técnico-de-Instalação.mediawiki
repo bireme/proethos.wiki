@@ -80,6 +80,8 @@ Dos serviços e autorizações necessários ao sistema destacam-se:
 * Habilitação do diretório “repositório” com privilégios de escrita e leitura para transferência e armazenamento de arquivos.
 * Recomenda-se a habilitação do ''CURL''&trade; para acesso a atualizações do sistema (opcional)
 
+NOTA: Garanta que a variável ''short_open_tag'' está configurada como ''On'' no arquivo php.ini. Caso contrário, o processo de logon falhará.
+
 == Instalação ==
 
 === Download do sistema ===
