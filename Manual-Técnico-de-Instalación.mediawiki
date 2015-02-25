@@ -78,6 +78,8 @@ Acerca de servicios y autorizaciones necesarias al sistema se destacan:
 * Tener el directorio “repositorio” con permisos de escritura y lectura para transferir y almacenar archivos.
 * Se recomenda habilitar el ''CURL'' para acceso de actualizaciones del sistema (opcional)
 
+NOTA: Garantizar que el ''short_open_tag'' está configurada como ''On'' en el archivo php.ini. De otra manera, el proceso de logon fallará.
+
 
 == INSTALACIÓN ==
 
