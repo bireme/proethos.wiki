@@ -2,7 +2,8 @@
 
 ## System overview presentation
 
-* En [Español](/bireme/proethos/_documents/presentation/ProEthos - es_ES - v0.14.52.pdf)
+* En [Español](/bireme/proethos/blob/master/_documents/presentation/ProEthos%20-%20es_ES%20-%20v0.14.52.pdf)
+* Em [Português](/bireme/proethos/blob/master/_documents/presentation/ProEthos%20-%20pt_BR%20-%20v0.14.52.pdf)
 
 ## Technical installation manual
 
