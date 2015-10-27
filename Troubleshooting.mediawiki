@@ -22,3 +22,7 @@
 #** site's domain is registered in a DNS server;
 #** using ping and traceroute tools, there are possible communication problems between your computer and the web.
 
+== Fixing system encoding ==
+If the database data was wrong, please dump database to sql file and use [tools/fix-encoding-database-dump.py] to fix data:
+
+tools/fix-encoding-database-dump.py /tmp/dump.sql > /tmp/new_dump.sql
