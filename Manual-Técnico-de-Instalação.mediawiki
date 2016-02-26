@@ -76,6 +76,7 @@ O sistema possui variadas funcionalidades entre as quais destacam-se:
 ==== Pré-requisitos ====
 
 Dos serviços e autorizações necessários ao sistema destacam-se:
+* Dar permissão de leitura e escrita para o usuário padrão do servidor de aplicação WEB (Ex. apache) para os diretórios documents e messages
 * Serviço de e-mail habilitado no servidor, podendo ser habilitado o envio de mensagens por um e-mail autenticado.
 * Habilitação do diretório “repositório” com privilégios de escrita e leitura para transferência e armazenamento de arquivos.
 * Recomenda-se a habilitação do ''CURL''&trade; para acesso a atualizações do sistema (opcional)
