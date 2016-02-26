@@ -201,7 +201,7 @@ No primeiro login o sistema vem pré configurado para o usuário e senha abaixo:
 |proethos
 |}
 
-É necessário que ao iniciar o uso do sistema execute no menu ADMINISTRADOR  as funções "Atualizar sistema" e "Atualizar mensagens do sistema"
+É necessário que ao iniciar o sistema execute no menu ADMINISTRADOR  as funções "Atualizar sistema" e "Atualizar mensagens do sistema"
 
 == Configurações ==
 
