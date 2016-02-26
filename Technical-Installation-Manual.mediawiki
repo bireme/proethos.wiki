@@ -197,6 +197,8 @@ At the first attempt to log in the system it is set by default to the values bel
 |proethos
 |}
 
+It is necessary to start the system to execute in ADMIN MENU, Update system and Update system fields.
+
 == CONFIGURING ==
 
 === Data configuration of the Committee ===
