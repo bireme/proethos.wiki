@@ -197,6 +197,8 @@ En el primer ''login'' el sistema se encuentra configurado préviamente con el u
 |proethos
 |}
 
+Es necesario que al iniciar el sistema tiene que executar en el MENÚ del ADMINISTRADOR las funciones Actualizar sistema y Actualizar campos del sistema  
+
 == Configurando ==
 
 === Configuración de los datos de la Comisión ===
